@@ -15,8 +15,8 @@ export interface ContactConfig {
 
 export const DEFAULT_CONTACT_CONFIG: ContactConfig = {
   studioName: "Habita Studio",
-  whatsappNumber: "50370000000",
-  whatsappDisplay: "+503 7000-0000",
+  whatsappNumber: "50375173602",
+  whatsappDisplay: "+503 7517-3602",
   email: "hola@habitastudio.sv",
   instagramHandle: "@habitastudio.sv",
   instagramUrl: "https://instagram.com/habitastudio.sv",

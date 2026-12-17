@@ -82,7 +82,7 @@ export function ContactSettingsModal({ open, onClose }: ContactSettingsModalProp
                 type="text"
                 value={form.whatsappNumber}
                 onChange={(e) => setForm({ ...form, whatsappNumber: e.target.value })}
-                placeholder="50370000000"
+                placeholder="50375173602"
                 className="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm text-zinc-900 focus:border-[#A67C52] focus:outline-none"
                 required
               />
@@ -95,7 +95,7 @@ export function ContactSettingsModal({ open, onClose }: ContactSettingsModalProp
                 type="text"
                 value={form.whatsappDisplay}
                 onChange={(e) => setForm({ ...form, whatsappDisplay: e.target.value })}
-                placeholder="+503 7000-0000"
+                placeholder="+503 7517-3602"
                 className="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm text-zinc-900 focus:border-[#A67C52] focus:outline-none"
                 required
               />
